@@ -1,0 +1,8 @@
+snowflake-connector-python
+pandas
+sentence-transformers
+faiss-cpu
+transformers
+langchain
+streamlit
+python-dotenv
